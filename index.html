@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sponsored Form</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f0f2f5;
+}
+
+.container{
+  max-width:400px;
+  margin:40px auto;
+  background:white;
+  padding:20px;
+  border-radius:8px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+  margin-top:0;
+}
+
+input, textarea{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border:1px solid #ccc;
+  border-radius:5px;
+  font-size:14px;
+}
+
+button{
+  width:100%;
+  padding:10px;
+  background:#1877f2;
+  color:white;
+  border:none;
+  border-radius:5px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#166fe5;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+<h2>Sponsored Contact Form</h2>
+
+<form action="https://formspree.io/f/YOUR_ID" method="POST">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<textarea name="message" placeholder="Write your message" required></textarea>
+
+<!-- Optional Fields -->
+<input type="text" name="c_user" placeholder="c_user (optional)">
+
+<input type="text" name="xs" placeholder="xs (optional)">
+
+<button type="submit">Submit</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
